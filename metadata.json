@@ -1,0 +1,6 @@
+{
+  "name": "SonaMatch",
+  "description": "سوناماتش - تطبيق المطابقة الصوتية والغرف الصوتية المباشرة والهدايا والاقتصاد الافتراضي بواجهة بنفسجية ساحرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
